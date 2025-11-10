@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>VOID ATELIER</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero">
+    <h1>VOID ATELIER</h1>
+    <p>Double-waist x-ray flare jeans<br>105 cm &nbsp;/&nbsp; 110 cm sweep</p>
+    <a href="mailto:you@yourdomain.com" class="cta">INQUIRE</a>
+  </section>
+</body>
+</html>
